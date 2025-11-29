@@ -1,0 +1,9 @@
+Class ClassName{
+// its is class block
+  public static void main(String[]args){
+// its is main methods block
+}
+}
+
+// Note : every java class must have a name,its known as class name
+// every class has a block its known as class block
